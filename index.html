@@ -1,321 +1,60 @@
+
 <!DOCTYPE html>
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="SynthxConnect - Soluções integradas de comércio, procurement, logística, inventário e gestão de armazéns.">
-
     <meta name="author" content="SynthxConnect, SU, Lda.">
-
+    <meta name="theme-color" content="#020b1c">
     <title>SynthxConnect | Soluções Empresariais Integradas</title>
-
-    <!-- CSS principal -->
     <link rel="stylesheet" href="assets/css/style.css">
-
-    <style>
-        /* Configuração geral */
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
-        }
-
-        p {
-            margin-bottom: 1rem;
-        }
-
-        /* Cabeçalho */
-        header {
-            background: linear-gradient(90deg, #020b1c, #063b70);
-            color: #fff;
-            text-align: center;
-            padding: 25px 20px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
-        }
-
-        header h1 {
-            font-size: 2.5em;
-            margin: 0 0 10px;
-        }
-
-        header p {
-            font-size: 1.1em;
-            margin-bottom: 10px;
-        }
-
-        header img {
-            display: block;
-            max-width: 180px;
-            width: 100%;
-            height: auto;
-            margin: 15px auto 0;
-        }
-
-        /* Menu de navegação */
-        .main-nav {
-            background: #07182d;
-            position: relative;
-            z-index: 1000;
-        }
-
-        .main-nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            margin: 0;
-            padding: 0;
-        }
-
-        .main-nav li {
-            margin: 0;
-            padding: 0;
-        }
-
-        .main-nav a {
-            display: block;
-            color: #fff;
-            text-decoration: none;
-            padding: 16px 18px;
-            font-size: 14px;
-            font-weight: bold;
-            transition: background .3s ease;
-        }
-
-        .main-nav a:hover,
-        .main-nav a.active {
-            background: #078be8;
-            color: #fff;
-        }
-
-        /* Conteúdo principal */
-        main {
-            max-width: 1200px;
-            margin: auto;
-            padding: 30px 20px;
-        }
-
-        section {
-            margin-bottom: 35px;
-        }
-
-        section h2 {
-            color: #063b70;
-            border-left: 5px solid #078be8;
-            padding-left: 12px;
-        }
-
-        section h3 {
-            color: #12385e;
-        }
-
-        /* Lista de serviços */
-        .services-list {
-            list-style: none;
-            padding: 0;
-        }
-
-        .services-list > li {
-            background: #f4f7fb;
-            border: 1px solid #dce5ef;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 18px;
-        }
-
-        .services-list > li > strong {
-            color: #063b70;
-            font-size: 1.2em;
-        }
-
-        .services-list ul {
-            padding-left: 25px;
-            margin-top: 10px;
-        }
-
-        .services-list ul li {
-            margin-bottom: 5px;
-        }
-
-        /* Compromisso e diferenciais */
-        .features-list {
-            padding-left: 22px;
-        }
-
-        .features-list li {
-            margin-bottom: 10px;
-        }
-
-        /* Rodapé */
-        footer {
-            background: #020b1c;
-            color: #fff;
-            text-align: center;
-            padding: 22px 15px;
-            margin-top: 30px;
-        }
-
-        footer p {
-            margin: 5px 0;
-        }
-
-        footer a {
-            color: #36a9ff;
-            text-decoration: none;
-        }
-
-        /* Responsividade */
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 2em;
-            }
-
-            .main-nav ul {
-                flex-direction: column;
-                align-items: stretch;
-            }
-
-            .main-nav li {
-                text-align: center;
-                border-bottom: 1px solid #263b52;
-            }
-
-            .main-nav a {
-                padding: 13px;
-            }
-
-            main {
-                padding: 20px 15px;
-            }
-        }
-    </style>
 </head>
 
 <body>
-
-    <!-- CABEÇALHO -->
     <header>
-
         <h1>SynthxConnect</h1>
-
-        <p>
-            Comércio | Procurement | Logística |
-            Inventário | Warehouse
-        </p>
-
-        <img
-            src="assets/images/logo.png"
-            alt="Logótipo da SynthxConnect"
-        >
-
+        <p>Comércio | Procurement | Logística | Inventário | Warehouse</p>
+        <img src="assets/images/logo.png" alt="Logótipo da SynthxConnect">
     </header>
 
-
-    <!-- MENU PRINCIPAL -->
     <nav class="main-nav" aria-label="Navegação principal">
-
         <ul>
-
-            <li>
-                <a href="index.html" class="active">Início</a>
-            </li>
-
-            <li>
-                <a href="loja.html">Loja</a>
-            </li>
-
-            <li>
-                <a href="procurement.html">Procurement</a>
-            </li>
-
-            <li>
-                <a href="logistica.html">Logística</a>
-            </li>
-
-            <li>
-                <a href="inventario.html">Inventário</a>
-            </li>
-
-            <li>
-                <a href="warehouse.html">Warehouse</a>
-            </li>
-
-            <li>
-                <a href="about.html">Sobre Nós</a>
-            </li>
-
-            <li>
-                <a href="contact.html">Contactos</a>
-            </li>
-
+            <li><a href="index.html" class="active">Início</a></li>
+            <li><a href="loja.html">Loja</a></li>
+            <li><a href="procurement.html">Procurement</a></li>
+            <li><a href="logistica.html">Logística</a></li>
+            <li><a href="inventario.html">Inventário</a></li>
+            <li><a href="warehouse.html">Warehouse</a></li>
+            <li><a href="about.html">Sobre Nós</a></li>
+            <li><a href="contact.html">Contactos</a></li>
         </ul>
-
     </nav>
 
-
-    <!-- CONTEÚDO PRINCIPAL -->
     <main>
-
-        <!-- APRESENTAÇÃO -->
         <section>
-
             <h2>Bem-vindo à SynthxConnect</h2>
-
-            <p>
-                A SynthxConnect é uma empresa orientada para o
-                desenvolvimento de actividades comerciais,
-                tecnológicas e soluções integradas.
-            </p>
-
-            <p>
-                A nossa abordagem procura integrar diferentes
-                áreas de negócio, promovendo eficiência operacional,
-                organização, qualidade e soluções adaptadas às
-                necessidades específicas dos nossos clientes.
-            </p>
-
+            <p>A SynthxConnect é uma empresa orientada para o desenvolvimento de actividades comerciais, tecnológicas e soluções integradas.</p>
+            <p>A nossa abordagem procura integrar diferentes áreas de negócio, promovendo eficiência operacional, organização, qualidade e soluções adaptadas às necessidades específicas dos nossos clientes.</p>
         </section>
 
-
-        <!-- ÁREAS DE ACTIVIDADE -->
         <section>
-
             <h2>As Nossas Áreas de Actividade</h2>
 
             <ul class="services-list">
-
-                <!-- LOJA -->
                 <li>
-
                     <strong>Loja | SynthxConnect Store</strong>
-
                     <ul>
                         <li>Compras online (Online Purchase)</li>
                         <li>Consulta de produtos e serviços</li>
-                        <li>Pedido de cotação (Request for Quotation)</li>
+                        <li>Pedidos de cotação (Request for Quotation)</li>
                         <li>Gestão de encomendas</li>
                     </ul>
-
-                    <p>
-                        Disponibilizar produtos e serviços através
-                        de uma plataforma comercial, promovendo
-                        acessibilidade, transparência e confiança.
-                    </p>
-
+                    <p>Disponibilizar produtos e serviços através de uma plataforma comercial, promovendo acessibilidade, transparência e confiança.</p>
                 </li>
 
-
-                <!-- PROCUREMENT -->
                 <li>
-
                     <strong>Procurement</strong>
-
                     <ul>
                         <li>Ordens de compra (Purchase Orders)</li>
                         <li>Gestão de fornecedores (Supplier Management)</li>
@@ -325,184 +64,81 @@
                         <li>Gestão de contratos (Contract Management)</li>
                         <li>Pedidos de cotação (Request for Quotation)</li>
                     </ul>
-
-                    <p>
-                        Garantir conformidade, transparência e
-                        eficácia nos processos de aquisição
-                        de mercadorias e serviços.
-                    </p>
-
+                    <p>Garantir conformidade, transparência e eficácia nos processos de aquisição de mercadorias e serviços.</p>
                 </li>
 
-
-                <!-- LOGÍSTICA -->
                 <li>
-
                     <strong>Logística</strong>
-
                     <ul>
                         <li>Distribuição e gestão de frotas (Fleet Management)</li>
                         <li>Gestão de transporte (Transport Management)</li>
                         <li>Rastreamento de transporte (Transport Tracking)</li>
                         <li>Gestão documental (Document Management)</li>
                     </ul>
-
-                    <p>
-                        Promover o fluxo eficiente de mercadorias,
-                        através da organização e acompanhamento
-                        das operações logísticas.
-                    </p>
-
+                    <p>Promover o fluxo eficiente de mercadorias através da organização e acompanhamento das operações logísticas.</p>
                 </li>
 
-
-                <!-- INVENTÁRIO -->
                 <li>
-
                     <strong>Inventário</strong>
-
                     <ul>
                         <li>Gestão de produtos (Product Management)</li>
                         <li>Movimentação de stock (Stock Movement Management)</li>
                         <li>Controlo de stock (Inventory Control)</li>
                         <li>Controlo de vendas directas</li>
                     </ul>
-
-                    <p>
-                        Optimizar o controlo de existências,
-                        acompanhar entradas e saídas e reduzir
-                        perdas e riscos operacionais.
-                    </p>
-
+                    <p>Optimizar o controlo de existências, acompanhar entradas e saídas e reduzir perdas e riscos operacionais.</p>
                 </li>
 
-
-                <!-- WAREHOUSE -->
                 <li>
-
                     <strong>Warehouse | Gestão de Armazéns</strong>
-
                     <ul>
                         <li>Alocação de produtos (Allocation Grid)</li>
                         <li>Embalagem (Packing)</li>
                         <li>Processamento de pedidos pendentes (Pending Orders)</li>
                         <li>Organização e gestão de armazenamento</li>
                     </ul>
-
-                    <p>
-                        Melhorar a organização dos espaços de
-                        armazenamento e a eficiência no
-                        processamento de mercadorias.
-                    </p>
-
+                    <p>Melhorar a organização dos espaços de armazenamento e a eficiência no processamento de mercadorias.</p>
                 </li>
-
             </ul>
-
         </section>
 
-
-        <!-- COMPROMISSO -->
         <section>
-
             <h2>Nosso Compromisso</h2>
-
-            <p>
-                Contribuir para o crescimento empresarial,
-                promovendo inovação, eficiência e adaptação
-                às exigências do mercado, através de soluções
-                integradas, escaláveis e personalizadas.
-            </p>
-
+            <p>Contribuir para o crescimento empresarial, promovendo inovação, eficiência e adaptação às exigências do mercado através de soluções integradas, escaláveis e personalizadas.</p>
         </section>
 
-
-        <!-- DIFERENCIAIS -->
         <section>
-
             <h2>Diferenciais da SynthxConnect</h2>
-
             <ul class="features-list">
-
-                <li>
-                    <strong>Profissionalismo:</strong>
-                    Compromisso com a qualidade e responsabilidade.
-                </li>
-
-                <li>
-                    <strong>Solidez e Confiabilidade:</strong>
-                    Processos organizados e foco nos resultados.
-                </li>
-
-                <li>
-                    <strong>Inovação:</strong>
-                    Adopção de soluções tecnológicas e modernas.
-                </li>
-
-                <li>
-                    <strong>Atendimento Personalizado:</strong>
-                    Identificação das necessidades e apresentação
-                    de soluções adequadas.
-                </li>
-
+                <li><strong>Profissionalismo:</strong> Compromisso com a qualidade e responsabilidade.</li>
+                <li><strong>Solidez e Confiabilidade:</strong> Processos organizados e foco nos resultados.</li>
+                <li><strong>Inovação:</strong> Adopção de soluções tecnológicas e modernas.</li>
+                <li><strong>Atendimento Personalizado:</strong> Identificação das necessidades e apresentação de soluções adequadas.</li>
             </ul>
-
         </section>
 
-
-        <!-- LIGAÇÃO INSTITUCIONAL -->
         <section>
-
             <h2>Uma Estrutura, Diferentes Soluções</h2>
-
+            <p>A SynthxConnect pode desenvolver, registar, gerir e explorar diferentes marcas comerciais e unidades de negócio integradas na sua estrutura empresarial.</p>
+            <p>A AutoSensX Parts é uma marca comercial da SynthxConnect, dedicada a sensores, bobinas de ignição e electrónica automóvel.</p>
             <p>
-                A SynthxConnect pode desenvolver, registar,
-                gerir e explorar diferentes marcas comerciais
-                e unidades de negócio, integradas na sua
-                estrutura empresarial.
-            </p>
-
-            <p>
-                A AutoSensX Parts é uma das marcas comerciais
-                da SynthxConnect, dedicada a sensores,
-                bobinas de ignição e electrónica automóvel.
-            </p>
-
-            <p>
-                <a href="loja.html">Visitar a nossa loja</a>
-                |
+                <a href="loja.html">Visitar a nossa loja</a> |
                 <a href="contact.html">Entrar em contacto</a>
             </p>
-
         </section>
-
     </main>
 
-
-    <!-- RODAPÉ -->
     <footer>
-
-        <p>
-            &copy; 2026 SynthxConnect, SU, Lda.
-            Todos os direitos reservados.
-        </p>
-
+        <p>&copy; <span id="current-year">2026</span> SynthxConnect, SU, Lda. Todos os direitos reservados.</p>
         <p>
             <a href="about.html">Sobre Nós</a> |
             <a href="contact.html">Contactos</a> |
             <a href="faq.html">FAQ</a> |
             <a href="parceiros.html">Parceiros</a>
         </p>
-
-        <p>
-            AutoSensX Parts é uma marca comercial da SynthxConnect.
-        </p>
-
+        <p>AutoSensX Parts é uma marca comercial da SynthxConnect.</p>
     </footer>
 
-
-    <!-- JAVASCRIPT -->
-    <script src="assets/js/script.js"></script>
-
+    <script src="assets/js/script.js" defer></script>
 </body>
 </html>
