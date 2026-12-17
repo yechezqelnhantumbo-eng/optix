@@ -1,67 +1,213 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Parceiros</title>
 
-  <!-- CSS Interno -->
+  <title>Os Nossos Parceiros | SynthxConnect</title>
+
+  <meta name="description" content="Conheça os parceiros da SynthxConnect e o nosso compromisso com relações de confiança e colaboração.">
+
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b1420;
+      color: #ffffff;
+    }
+
     .parceiros-section {
+      width: 100%;
+      padding: 85px 20px;
       text-align: center;
-      margin: 40px 0;
+      background:
+        radial-gradient(circle at top, #19334b 0%, #0b1420 65%);
+    }
+
+    .parceiros-content {
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .parceiros-label {
+      color: #00c8e8;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
     }
 
     .parceiros-title {
-      font-size: 2.5rem;
-      font-weight: bold;
-      color: #2C3E50;
-      margin-bottom: 20px;
-      letter-spacing: 2px;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .parceiros-description {
+      max-width: 650px;
+      margin: 0 auto 55px;
+      color: #b8c6d3;
+      font-size: 1.05rem;
+      line-height: 1.7;
     }
 
     .parceiros-container {
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 30px;
-      overflow: hidden;
+      max-width: 850px;
+      margin: 0 auto;
     }
 
-    .logo img {
-      width: 120px;
-      height: auto;
-      animation: rotacionar 10s linear infinite;
+    .parceiro-card {
+      min-height: 250px;
+      padding: 35px 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+      background: #ffffff;
+      border: 1px solid rgba(0, 200, 232, 0.2);
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
-    @keyframes rotacionar {
-      0% {
-        transform: rotate(0deg);
+    .parceiro-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 20px 45px rgba(0, 200, 232, 0.12);
+    }
+
+    .parceiro-logo {
+      width: 100%;
+      max-width: 330px;
+      height: 125px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .parceiro-name {
+      color: #203347;
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .parceiros-footer {
+      margin-top: 55px;
+      color: #91a5b8;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    .parceiros-footer strong {
+      color: #00c8e8;
+    }
+
+    @media (max-width: 650px) {
+      .parceiros-section {
+        padding: 60px 18px;
       }
-      100% {
-        transform: rotate(360deg);
+
+      .parceiros-container {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        gap: 22px;
+      }
+
+      .parceiro-card {
+        min-height: 220px;
+      }
+
+      .parceiro-logo {
+        max-width: 280px;
+        height: 110px;
+      }
+
+      .parceiros-description {
+        margin-bottom: 35px;
       }
     }
 
-    @media (max-width: 768px) {
-      .logo img {
-        width: 90px;
+    @media (prefers-reduced-motion: reduce) {
+      .parceiro-card {
+        transition: none;
+      }
+
+      .parceiro-card:hover {
+        transform: none;
       }
     }
   </style>
 </head>
+
 <body>
 
-  <!-- Seção de Parceiros -->
-  <div class="parceiros-section">
-    <h2 class="parceiros-title">Trusted by:</h2>
-    <div class="parceiros-container">
-      <div class="logo"><img src="logo1.png" alt="Parceiro 1"></div>
-      <div class="logo"><img src="logo2.png" alt="Parceiro 2"></div>
-      <div class="logo"><img src="logo3.png" alt="Parceiro 3"></div>
-      <!-- Mais logotipos podem ser adicionados aqui -->
+  <section class="parceiros-section">
+
+    <div class="parceiros-content">
+
+      <p class="parceiros-label">Rede de colaboração</p>
+
+      <h1 class="parceiros-title">Os Nossos Parceiros</h1>
+
+      <p class="parceiros-description">
+        Valorizamos relações de confiança, colaboração e compromisso
+        com a excelência. Conheça as organizações que fazem parte
+        da nossa rede de parceiros.
+      </p>
+
+      <div class="parceiros-container">
+
+        <!-- Clínica Vossa Saúde -->
+        <article class="parceiro-card">
+
+          <img
+            src="images/parceiros/hospital vossa saude lda.png"
+            alt="Logótipo do hospital Vossa Saúde, Lda."
+            class="parceiro-logo"
+            loading="lazy"
+          >
+
+          <h2 class="parceiro-name">
+            Hospital Vossa Saúde, Lda.
+          </h2>
+
+        </article>
+
+        <!-- Makanhão -->
+        <article class="parceiro-card">
+
+          <img
+            src="images/parceiros/makanhao su lda.png"
+            alt="Logótipo da Makanhão, SU, Lda."
+            class="parceiro-logo"
+            loading="lazy"
+          >
+
+          <h2 class="parceiro-name">
+            Makanhão, SU, Lda.
+          </h2>
+
+        </article>
+
+      </div>
+
+      <div class="parceiros-footer">
+        <strong>SynthxConnect</strong> — Construindo relações, criando valor.
+      </div>
+
     </div>
-  </div>
+
+  </section>
 
 </body>
 </html>
